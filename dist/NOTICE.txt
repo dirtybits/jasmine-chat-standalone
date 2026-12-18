@@ -1,0 +1,2 @@
+Jasmine Chat
+Copyright (c) 2026 dirtybits

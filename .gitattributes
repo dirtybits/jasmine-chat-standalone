@@ -1,0 +1,2 @@
+# Keep the ready-to-run browser build available in ZIP downloads.
+dist/** linguist-generated=true

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jasmine with a host composer</title>
+  <link rel="stylesheet" href="./page.css">
+  <script defer src="./jasmine-chat.js"></script>
+  <script defer src="./embed.js"></script>
+</head>
+<body class="example">
+  <header><strong>Chat</strong><small>Offline demo</small><button id="reset">New chat</button></header>
+  <p id="tip">This page supplies the input. Jasmine renders the conversation.</p>
+  <div id="thread" hidden></div>
+  <form><input aria-label="Message" placeholder="Ask for a code example…" maxlength="4000" autocomplete="off"><button>Send</button></form>
+</body>
+</html>
