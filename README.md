@@ -1,6 +1,8 @@
 # Jasmine Chat
 
-Open [the single-file preview](dist/Jasmine-Preview.html) in a desktop browser. Choose **Write code** and press Enter. Try Stop, Try again, Copy code, and the light and dark themes. The preview generates sample replies locally and blocks network requests. It requires no installation.
+[Try Jasmine Chat in your browser](https://dirtybits.github.io/jasmine-chat-standalone/) or download [the single-file preview](dist/Jasmine-Preview.html) to use offline. Both demos generate sample replies in your browser. They never send your messages to a model.
+
+Choose **Write code** and press Enter. Try Stop, Try again, Copy code, and the light and dark themes.
 
 ## Choose how much of the interface to use
 
@@ -103,6 +105,6 @@ The first three commands install dependencies, test the chat logic and rebuild t
 
 ## License
 
-Copyright (c) 2026 dirtybits. Jasmine Chat uses the [Apache License, Version 2.0](LICENSE). See the [attribution notice](NOTICE).
+Copyright (c) 2026 dirtybits. Jasmine Chat uses the [MIT License](LICENSE). See the [attribution notice](NOTICE).
 
 The bundled libraries and fonts retain their own licenses. See the [third-party notices](dist/THIRD-PARTY.md), [Geist license](dist/geist-LICENSE.txt) and [Geist Mono license](dist/geist-mono-LICENSE.txt).
