@@ -88,7 +88,7 @@ export function Chat({ session }: { session: Session }) {
           }}>
           {!messages.length && !thread && <section className="welcome">
             <div className="welcome-flower"><Mark size={56} /></div>
-            <h1>Good things start<br/>with a conversation<span>.</span></h1>
+            <h1>Own your inference</h1>
             <p className="welcome-subtitle">Ask a question, shape an idea, or make something useful.</p>
             <div className="quick-actions">{starters.map(({label,icon:Icon,prompt}) =>
               <button key={label} onClick={() => { setDraft(prompt); focus(); }}>
